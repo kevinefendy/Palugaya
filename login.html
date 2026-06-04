@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login</title>
+
+  <link rel="stylesheet" href="/src/output.css">
+
+  <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+</head>
+
+<body class="bg-white">
+
+  <div class="grid md:grid-cols-2 min-h-screen">
+
+    <!-- LOGIN SECTION -->
+    <div class="flex items-center justify-center px-8 py-10">
+
+      <div class="w-full max-w-md">
+
+        <!-- TITLE -->
+        <h1 class="text-5xl font-bold">
+          Welcome Back
+        </h1>
+
+        <p class="text-gray-500 mt-4 mb-8">
+          Login untuk melanjutkan belanja fashion favoritmu.
+        </p>
+
+        <!-- FORM -->
+        <form id="loginForm" class="space-y-5">
+
+          <input
+            type="email"
+            id="email"
+            placeholder="Masukkan Email"
+            class="w-full border border-gray-300 px-4 py-3 rounded-xl outline-none focus:ring-2 focus:ring-black"
+          >
+
+          <input
+            type="password"
+            id="password"
+            placeholder="Masukkan Password"
+            class="w-full border border-gray-300 px-4 py-3 rounded-xl outline-none focus:ring-2 focus:ring-black"
+          >
+
+          <button
+            type="submit"
+            class="w-full bg-black text-white py-3 rounded-xl hover:opacity-90 transition"
+          >
+            Login
+          </button>
+
+        </form>
+
+        <!-- REGISTER -->
+        <p class="mt-6 text-gray-500">
+          Belum punya akun?
+
+          <a
+            href="register.html"
+            class="font-semibold text-black"
+          >
+            Register
+          </a>
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- IMAGE SECTION -->
+    <div class="hidden md:block relative overflow-hidden">
+
+      <img
+        src="https://plus.unsplash.com/premium_photo-1664202526559-e21e9c0fb46a?q=80&w=1170&auto=format&fit=crop"
+        alt="Fashion"
+        class="w-full h-screen object-cover hover:scale-105 transition duration-700"
+      >
+
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black/40"></div>
+
+      <!-- Text -->
+      <div class="absolute bottom-12 left-12 text-white">
+
+        <h2 class="text-6xl font-bold leading-tight">
+          Welcome <br>
+          Back
+        </h2>
+
+        <p class="mt-4 text-lg max-w-md">
+          Masuk dan temukan koleksi fashion terbaru
+          dengan kualitas terbaik dan harga terjangkau.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="/dist/js/login.js"></script>
+
+</body>
+</html>

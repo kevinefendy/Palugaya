@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Register</title>
+
+  <link rel="stylesheet" href="/src/output.css">
+
+  <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+</head>
+
+<body class="bg-white">
+
+  <div class="grid md:grid-cols-2 min-h-screen">
+
+    <!-- FORM REGISTER -->
+    <div class="flex items-center justify-center px-8 py-10">
+
+      <div class="w-full max-w-md">
+
+        <!-- TITLE -->
+        <h1 class="text-5xl font-bold">
+          Create Account
+        </h1>
+
+        <p class="text-gray-500 mt-4 mb-8">
+          Buat akun untuk mulai berbelanja fashion favoritmu.
+        </p>
+
+        <!-- FORM -->
+        <form id="registerForm" class="space-y-5">
+
+          <input
+            type="text"
+            id="name"
+            placeholder="Nama Lengkap"
+            class="w-full border border-gray-300 px-4 py-3 rounded-xl outline-none focus:ring-2 focus:ring-black"
+          >
+
+          <input
+            type="email"
+            id="email"
+            placeholder="Email"
+            class="w-full border border-gray-300 px-4 py-3 rounded-xl outline-none focus:ring-2 focus:ring-black"
+          >
+
+          <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            class="w-full border border-gray-300 px-4 py-3 rounded-xl outline-none focus:ring-2 focus:ring-black"
+          >
+
+          <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Konfirmasi Password"
+            class="w-full border border-gray-300 px-4 py-3 rounded-xl outline-none focus:ring-2 focus:ring-black"
+          >
+
+          <button
+            type="submit"
+            class="w-full bg-black text-white py-3 rounded-xl hover:opacity-90 transition"
+          >
+            Register
+          </button>
+
+        </form>
+
+        <!-- LOGIN -->
+        <p class="mt-6 text-gray-500">
+          Sudah punya akun?
+
+          <a
+            href="login.html"
+            class="font-semibold text-black"
+          >
+            Login
+          </a>
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- IMAGE SECTION -->
+    <div class="hidden md:block relative overflow-hidden">
+
+      <img
+        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1600&auto=format&fit=crop"
+        alt="Fashion"
+        class="w-full h-screen object-cover"
+      >
+
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black/40"></div>
+
+      <!-- Text -->
+      <div class="absolute bottom-12 left-12 text-white">
+
+        <h2 class="text-6xl font-bold leading-tight">
+          Fashion <br>
+          Starts Here
+        </h2>
+
+        <p class="mt-4 text-lg max-w-md">
+          Temukan koleksi fashion pria dan wanita modern
+          dengan kualitas terbaik dan harga terjangkau.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="/dist/js/register.js"></script>
+
+</body>
+</html>

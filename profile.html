@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Profile</title>
+
+  <link rel="stylesheet" href="/src/output.css">
+
+  <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen py-10 px-5">
+
+  <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden">
+
+    <!-- HEADER -->
+    <div class="bg-black p-8 text-white">
+
+      <div class="flex flex-col md:flex-row items-center gap-6">
+
+        <img 
+          src="https://i.pravatar.cc/150"
+          class="w-32 h-32 rounded-full border-4 border-white object-cover"
+        >
+
+        <div>
+
+          <h1 class="text-3xl font-bold">
+            John Doe
+          </h1>
+
+          <p class="text-gray-300 mt-2">
+            Fashion Enthusiast
+          </p>
+
+          <div class="flex gap-5 mt-4 text-sm">
+
+            <p class="flex items-center gap-2">
+              <iconify-icon icon="mdi:email-outline"></iconify-icon>
+              johndoe@gmail.com
+            </p>
+
+            <p class="flex items-center gap-2">
+              <iconify-icon icon="mdi:phone-outline"></iconify-icon>
+              0812-3456-7890
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="p-8 grid md:grid-cols-2 gap-8">
+
+      <!-- INFORMASI -->
+      <div>
+
+        <h2 class="text-2xl font-bold mb-5">
+          Informasi Akun
+        </h2>
+
+        <div class="space-y-4">
+
+          <div class="border rounded-2xl p-4">
+            <p class="text-gray-500 text-sm">
+              Username
+            </p>
+
+            <h1 class="font-semibold mt-1">
+              johndoe123
+            </h1>
+          </div>
+
+          <div class="border rounded-2xl p-4">
+            <p class="text-gray-500 text-sm">
+              Alamat Rumah
+            </p>
+
+            <h1 class="font-semibold mt-1">
+              Jl. Merdeka No. 10, Bandung
+            </h1>
+          </div>
+
+          <div class="border rounded-2xl p-4">
+            <p class="text-gray-500 text-sm">
+              Bergabung Sejak
+            </p>
+
+            <h1 class="font-semibold mt-1">
+              Januari 2026
+            </h1>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- MENU -->
+      <div>
+
+        <h2 class="text-2xl font-bold mb-5">
+          Menu
+        </h2>
+
+        <div class="space-y-4">
+
+          <a 
+            href="home.html"
+            class="flex items-center justify-between border p-4 rounded-2xl hover:bg-gray-100 transition"
+          >
+
+            <span class="flex items-center gap-3">
+              <iconify-icon icon="mdi:home-outline" width="24"></iconify-icon>
+              Home
+            </span>
+
+            <iconify-icon icon="mdi:chevron-right"></iconify-icon>
+
+          </a>
+
+          <a 
+            href="cart.html"
+            class="flex items-center justify-between border p-4 rounded-2xl hover:bg-gray-100 transition"
+          >
+
+            <span class="flex items-center gap-3">
+              <iconify-icon icon="mdi:cart-outline" width="24"></iconify-icon>
+              Keranjang
+            </span>
+
+            <iconify-icon icon="mdi:chevron-right"></iconify-icon>
+
+          </a>
+
+          <a 
+            href="login.html"
+            class="flex items-center justify-between bg-black text-white p-4 rounded-2xl hover:opacity-90 transition"
+          >
+
+            <span class="flex items-center gap-3">
+              <iconify-icon icon="mdi:logout" width="24"></iconify-icon>
+              Logout
+            </span>
+
+            <iconify-icon icon="mdi:chevron-right"></iconify-icon>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CART NIH BOS</title>
+    <link rel="stylesheet" href="/src/output.css">
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="bg-white fixed top-0 left-0 w-full shadow z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+
+      <!-- LOGO -->
+      <a href="home.html" class="flex items-center gap-2">
+        <iconify-icon icon="mdi:shopping" width="28"></iconify-icon>
+
+        <span class="text-2xl font-bold">
+          Palugaya 
+        </span>
+      </a>
+
+      <!-- MENU -->
+      <div class="flex items-center gap-6">
+
+        
+        <a 
+          href="login.html"
+          class="font-medium hover:text-gray-500 transition"
+        >
+          Logout
+        </a>
+
+        <a href="cart.html">
+          <iconify-icon 
+            icon="mdi:cart-outline" 
+            width="28">
+          </iconify-icon>
+        </a>
+        
+        <!-- PROFILE -->
+        <a href="profile.html">
+          <iconify-icon 
+            icon="mdi:account-circle-outline" 
+            width="30">
+          </iconify-icon>
+        </a>
+      </div>
+
+    </div>
+  </nav>
+    <h1 class="text-center font-semibold text-gray-700 tracking-wide py-5 text-xl">
+    INI CART PRODUK
+    </h1>
+    <div id="cart-container"
+      class="max-w-4xl mx-auto mt-10 px-5"
+></div>
+    <script src="/dist/js/cart.js"></script>
+</body>
+</html>
