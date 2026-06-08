@@ -6,7 +6,10 @@ async function getProducts() {
 
     let response = await fetch("https://fakestoreapi.com/products");
 
-    allProducts = await response.json();
+      allProducts = (await response.json()).map(product => ({
+      ...product,
+      stock: Math.floor(Math.random() * 50) + 1
+    }));
 
     renderProducts(allProducts);
 
@@ -55,6 +58,8 @@ function renderProducts(products) {
           <p class="text-yellow-500 mt-2">
             ⭐ ${p.rating.rate} (${p.rating.count})
           </p>
+
+      
 
             <h2 class="text-2xl font-bold mt-3">
             Rp ${ (p.price * 10000).toLocaleString("id-ID") }
