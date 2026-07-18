@@ -1,16 +1,19 @@
 {
   "dependencies": {
-    "@tailwindcss/cli": "^4.2.4",
     "flowbite": "^4.0.1",
     "tailwindcss": "^4.2.4"
   },
   "name": "ujilevelddg",
   "version": "1.0.0",
   "main": "index.js",
-  "devDependencies": {},
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.4",
+    "postcss": "^8.5.0",
+    "postcss-cli": "^11.0.0"
+  },
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch",
-    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css"
+    "dev": "postcss ./src/input.css -o ./src/output.css --watch",
+    "build": "postcss ./src/input.css -o ./src/output.css"
   },
   "author": "",
   "license": "ISC",

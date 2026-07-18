@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css",
+  "buildCommand": "npm run build",
   "outputDirectory": ".",
   "framework": null,
   "rewrites": [
