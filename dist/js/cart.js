@@ -146,14 +146,49 @@ function hapus(i) {
 
 function checkout(total) {
 
-  if (!total)
-    return alert("Pilih produk dulu!");
+  if (!total) {
 
-  alert(`Total pembayaran: ${rupiah(total)}`);
+    alert("Pilih produk dulu!");
+    return;
 
-  localStorage.removeItem("cart");
+  }
+
+  let cart = getCart();
+
+  let selectedItems =
+    cart.filter(item => item.checked);
+
+  let orderHistory =
+    JSON.parse(
+      localStorage.getItem("orderHistory")
+    ) || [];
+
+  orderHistory.push({
+
+    id: Date.now(),
+
+    date: new Date().toLocaleString("id-ID"),
+
+    total: total,
+
+    items: selectedItems
+
+  });
+
+  localStorage.setItem(
+    "orderHistory",
+    JSON.stringify(orderHistory)
+  );
+
+  let remainingCart =
+    cart.filter(item => !item.checked);
+
+  saveCart(remainingCart);
+
+  alert("Checkout berhasil!");
 
   renderCart();
+
 }
 
 renderCart();

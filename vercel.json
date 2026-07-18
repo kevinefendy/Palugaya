@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css",
+  "outputDirectory": ".",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/:path((?!.*\\.).+)",
+      "destination": "/:path.html"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>History Pesanan</title>
+
+  <link rel="stylesheet" href="/src/output.css">
+
+  <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white fixed top-0 left-0 w-full shadow z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+
+        
+        <span class="text-2xl font-bold">
+          Palugaya 
+        </span>
+      </a>
+
+      <!-- MENU -->
+      <div class="flex items-center gap-6">
+
+        
+        <a 
+          href="login.html"
+          class="font-medium hover:text-gray-500 transition"
+        >
+          Logout
+        </a>
+
+        <a href="cart.html">
+          <iconify-icon 
+            icon="mdi:cart-outline" 
+            width="28">
+          </iconify-icon>
+        </a>
+        
+        <!-- PROFILE -->
+        <a href="profile.html">
+          <iconify-icon 
+            icon="mdi:account-circle-outline" 
+            width="30">
+          </iconify-icon>
+        </a>
+      </div>
+
+    </div>
+  </nav>
+  <div class="max-w-5xl mx-auto p-6">
+
+    <h1 class="text-3xl font-bold mb-6">
+      Riwayat Pesanan
+    </h1>
+
+    <div id="history-container"></div>
+
+  </div>
+
+  <script src="/dist/js/historiPesanan.js"></script>
+
+</body>
+</html>
